@@ -14,6 +14,6 @@ int main() {
     if (y != 0) {
         printf("Division : %.2f\n", division(x, y));
     }
-printf("Puissance : %d\n", puissance(2, 3));
+    printf("Puissance : %d\n", puissance(2, 3));
     return 0;
 }

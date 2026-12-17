@@ -13,7 +13,7 @@ int multiplication(int a, int b) {
 }
 
 float division(int a, int b) {
-    if (b != 0) {
+    if (b == 0) {
             printf("erreur: division impossible !\n");
         return 0;
     }

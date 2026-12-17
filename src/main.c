@@ -1,0 +1,19 @@
+#include <stdio.h>
+#include "../include/operations.h"
+
+int main() {
+    int x = 10;
+    int y = 5;
+
+    printf("=== Calculatrice basique ===\n\n");
+
+    printf("Addition : %d\n", addition(x, y));
+    printf("Soustraction : %d\n", soustraction(x, y));
+    printf("Multiplication : %d\n", multiplication(x, y));
+
+    if (y != 0) {
+        printf("Division : %.2f\n", division(x, y));
+    }
+
+    return 0;
+}

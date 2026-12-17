@@ -19,11 +19,20 @@ float division(int a, int b) {
     }
      return (float)a / b;
 }
-int puissance(int base, int exposant) {
-    int resultat = 1;
+double puissance(int base, int exposant) {
+    double resultat = 1.0;
+    int n = exposant;
 
-    for (int i = 0; i < exposant; i++) {
-        resultat = resultat * base;
+    if (n < 0) {
+        n = -n;
+    }
+
+    for (int i = 0; i < n; i++) {
+        resultat *= base;
+    }
+
+    if (exposant < 0) {
+        return 1.0 / resultat;
     }
 
     return resultat;

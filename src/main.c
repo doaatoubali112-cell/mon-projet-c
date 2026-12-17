@@ -4,9 +4,7 @@
 int main() {
     int x = 10;
     int y = 5;
-
-    printf("=== Calculatrice - branche A ===\n\n");
-
+    printf("=== Calculatrice - conflit résolu ===\n\n");
     printf("Addition : %d\n", addition(x, y));
     printf("Soustraction : %d\n", soustraction(x, y));
     printf("Multiplication : %d\n", multiplication(x, y));
